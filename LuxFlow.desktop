@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=LuxFlow
+Comment=Controle de iluminação DMX da IBAS
+Exec=sh -c "d=\\$(dirname \\"\\$1\\"); for s in \\"\\$d/LuxFlow.sh\\" \\"\\$d/LuxFlow/LuxFlow.sh\\"; do [ -x \\"\\$s\\" ] && exec \\"\\$s\\"; done; notify-send LuxFlow \\"Deixe este atalho na pasta do LuxFlow (ou ao lado dela).\\"" sh %k
+Icon=luxflow
+Terminal=false
+Categories=AudioVideo;
+StartupWMClass=br-ibas-lumibas-App
