@@ -1,0 +1,22 @@
+LuxFlow - controle de iluminação DMX
+
+Requisito: Java 21 ou mais novo instalado (https://adoptium.net).
+
+Windows: dê dois cliques em LuxFlow.bat.
+
+Linux:   na primeira vez, clique com o botão direito em LuxFlow.sh e escolha
+         "Executar como programa" (ou rode ./LuxFlow.sh no terminal).
+         Isso abre o programa e cria o atalho LuxFlow no menu de aplicativos
+         e na área de trabalho, já liberado para iniciar.
+
+         LuxFlow.desktop: atalho que abre o LuxFlow.sh que estiver na mesma
+         pasta ou numa pasta "LuxFlow" ao lado dele. Copie-o para a área de
+         trabalho e, se pedido, clique com o botão direito e escolha
+         "Permitir iniciar". O gerenciador de arquivos do GNOME não abre
+         atalhos .desktop dentro de pastas comuns; use o da área de trabalho
+         ou o do menu de aplicativos.
+
+         Se mover esta pasta, rode o LuxFlow.sh de novo para atualizar os atalhos.
+
+No Linux, para usar a interface USB, o usuário precisa estar no grupo
+"dialout":  sudo usermod -aG dialout $USER   (depois saia e entre de novo)
